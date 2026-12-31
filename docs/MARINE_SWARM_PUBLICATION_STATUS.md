@@ -13,7 +13,7 @@
 | Integration | `build_marine_os()` | `marine.domain=ACTIVE`, vehicles `marine-auv-01`, `marine-rov-01`, `marine-usv-01` |
 | Secret scan | Regex scan for GitHub tokens, AWS keys, private-key headers, plaintext secrets | **0 hits** |
 | Terrain / bytecode | File inventory scan | **0 Terrain source files**, **0 `.pyc` files** |
-| Manifest | `runs/MARINE_SWARM_SHA256_v1.csv` | **216/216 rows recomputed exact**, SHA `BB6AD865E89514D470BA41761A43F015F84EBCADD8ED919BB610DACBE5B44ED9` |
+| Manifest | `runs/MARINE_SWARM_SHA256_v1.csv` | **218/218 rows recomputed exact**; manifest digest recorded in `runs/MARINE_SWARM_SHA256_v1.sha256` |
 
 ## Scope and omissions
 - Published: complete `ss_droneos/domains/marine/` (23 modules), `integration_marine.py`, frozen schema 1.0 contract and genuinely required shared core interfaces (`sdk`, `core`, `communication`, `registry`, `plugin_manager`, `telemetry`, `mission`, `gcs`, `safety`, `security`, simulation core, AeroMesh reference + `hackathon`/`drone_os` shared runtime), `tests/marine/` (23 files), `docs/marine/` (10 baseline docs + gap audit + 16 specs), test logs, source manifest evidence, README and `pyproject.toml`.
