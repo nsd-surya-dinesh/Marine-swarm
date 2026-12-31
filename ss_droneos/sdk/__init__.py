@@ -1,0 +1,41 @@
+"""Frozen SDK surface for SS DroneOS domain plugins."""
+
+from .contracts import (
+    SCHEMA_VERSION,
+    AckEnvelope,
+    AckStatus,
+    Capability,
+    CommandEnvelope,
+    CommandHandler,
+    CommandSource,
+    DomainKind,
+    DomainMode,
+    DomainPlugin,
+    EventEnvelope,
+    HealthEnvelope,
+    HealthStatus,
+    LifecycleState,
+    PluginManifest,
+    TelemetryEnvelope,
+    TelemetrySource,
+)
+
+__all__ = [
+    "SCHEMA_VERSION",
+    "AckEnvelope",
+    "AckStatus",
+    "Capability",
+    "CommandEnvelope",
+    "CommandHandler",
+    "CommandSource",
+    "DomainKind",
+    "DomainMode",
+    "DomainPlugin",
+    "EventEnvelope",
+    "HealthEnvelope",
+    "HealthStatus",
+    "LifecycleState",
+    "PluginManifest",
+    "TelemetryEnvelope",
+    "TelemetrySource",
+]
